@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "367578370561",
+    "project_id": "maas-kitchen-5737e",
+    "storage_bucket": "maas-kitchen-5737e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367578370561:android:c5fb44a22526ec3b342600",
+        "android_client_info": {
+          "package_name": "com.example.maas_kitchen_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7fXxQ-Y0q2HTVKiKGGIhPI6tAP9v8Xts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

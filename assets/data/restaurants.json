@@ -1,0 +1,42 @@
+[
+  {
+    "id": "rest_taste_of_indore",
+    "name": "Taste of Indore",
+    "rating": 4.3,
+    "cuisines": [
+      "North Indian",
+      "Chinese"
+    ],
+    "areas": [
+      "Vijay Nagar",
+      "AB Road"
+    ],
+    "etaMin": 30
+  },
+  {
+    "id": "rest_spice_route",
+    "name": "Spice Route",
+    "rating": 4.6,
+    "cuisines": [
+      "South Indian"
+    ],
+    "areas": [
+      "Palasia",
+      "Bhawarkuan"
+    ],
+    "etaMin": 25
+  },
+  {
+    "id": "rest_street_bites",
+    "name": "Street Bites",
+    "rating": 4.1,
+    "cuisines": [
+      "Fast Food"
+    ],
+    "areas": [
+      "Vijay Nagar",
+      "Palasia"
+    ],
+    "etaMin": 20
+  }
+]

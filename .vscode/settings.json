@@ -1,0 +1,9 @@
+{
+  "dart.flutterSdkPath": "flutter",
+  "editor.formatOnSave": true,
+  "files.exclude": {
+    "**/.dart_tool": true,
+    "**/build": true
+  },
+  "java.configuration.updateBuildConfiguration": "interactive"
+}

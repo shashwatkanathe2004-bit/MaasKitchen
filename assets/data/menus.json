@@ -1,0 +1,88 @@
+{
+  "rest_taste_of_indore": [
+    {
+      "id": "itm_paneer_butter_masala",
+      "restaurantId": "rest_taste_of_indore",
+      "name": "Paneer Butter Masala",
+      "description": "Rich & creamy gravy with paneer",
+      "price": 180,
+      "veg": true
+    },
+    {
+      "id": "itm_dal_tadka",
+      "restaurantId": "rest_taste_of_indore",
+      "name": "Dal Tadka",
+      "description": "Yellow dal tempered with spices",
+      "price": 140,
+      "veg": true
+    },
+    {
+      "id": "itm_veg_biryani",
+      "restaurantId": "rest_taste_of_indore",
+      "name": "Veg Biryani",
+      "description": "Aromatic basmati with veggies",
+      "price": 160,
+      "veg": true
+    },
+    {
+      "id": "itm_chicken_biryani",
+      "restaurantId": "rest_taste_of_indore",
+      "name": "Chicken Biryani",
+      "description": "Hyderabadi style",
+      "price": 220,
+      "veg": false
+    }
+  ],
+  "rest_spice_route": [
+    {
+      "id": "itm_dosa_masala",
+      "restaurantId": "rest_spice_route",
+      "name": "Masala Dosa",
+      "description": "Crispy dosa with aloo masala",
+      "price": 110,
+      "veg": true
+    },
+    {
+      "id": "itm_idli",
+      "restaurantId": "rest_spice_route",
+      "name": "Idli Sambhar",
+      "description": "4 pcs idli with sambhar",
+      "price": 80,
+      "veg": true
+    },
+    {
+      "id": "itm_pasta_white",
+      "restaurantId": "rest_spice_route",
+      "name": "White Sauce Pasta",
+      "description": "Creamy pasta",
+      "price": 200,
+      "veg": true
+    }
+  ],
+  "rest_street_bites": [
+    {
+      "id": "itm_burger",
+      "restaurantId": "rest_street_bites",
+      "name": "Veg Burger",
+      "description": "Crispy patty with cheese",
+      "price": 120,
+      "veg": true
+    },
+    {
+      "id": "itm_pizza_margherita",
+      "restaurantId": "rest_street_bites",
+      "name": "Pizza Margherita",
+      "description": "Classic cheese & basil",
+      "price": 250,
+      "veg": true
+    },
+    {
+      "id": "itm_poha",
+      "restaurantId": "rest_street_bites",
+      "name": "Indori Poha",
+      "description": "Authentic Indori style",
+      "price": 50,
+      "veg": true
+    }
+  ]
+}
